@@ -7,7 +7,7 @@ export default function Leadership() {
   return (
     <Section id="leadership" className="bg-[var(--color-paper)] border-b border-[var(--color-line)]">
       <SectionHeading
-        kicker="Stage talks & technical leadership"
+        kicker="Community & speaking"
         title="Beyond the code:"
         accent="speaking & leadership"
         desc="Articulating distributed architectures on stage, competing as national finalists, and mentoring developer teams in concurrency and defensive engineering."
@@ -46,7 +46,7 @@ export default function Leadership() {
                   Leadership Philosophy
                 </p>
                 <p className="mt-1.5 text-sm sm:text-[15px] font-medium leading-relaxed text-[var(--color-ink)] italic">
-                  &ldquo;Software engineering leadership isn&apos;t just about what runs in the terminal—it&apos;s about how clearly you defend architectural decisions, mentor peers, and inspire teams to build with conviction.&rdquo;
+                  &ldquo;Software engineering leadership isn&apos;t just about what runs in the terminal. It&apos;s about how clearly you defend architectural decisions, mentor peers, and inspire teams to build with conviction.&rdquo;
                 </p>
                 <div className="mt-3 flex items-center justify-between border-t border-[var(--color-line)]/60 pt-3">
                   <span className="font-sans text-xs font-semibold text-[var(--color-ink)]">

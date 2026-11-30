@@ -138,7 +138,7 @@ export default function Contact() {
               <div className="w-36 shrink-0 overflow-hidden rounded-2xl border border-[var(--color-line)] bg-[var(--color-ink)] shadow-sm sm:w-40">
                 <img
                   src={profile.portrait || "/assets/professional-portrait.jpg"}
-                  alt={`${profile.name} — ${profile.role}`}
+                  alt={`${profile.name}, ${profile.role}`}
                   loading="lazy"
                   decoding="async"
                   className="aspect-[4/5] w-full object-cover object-top transition-transform duration-500 hover:scale-105"
@@ -155,7 +155,7 @@ export default function Contact() {
                 <p className="text-xs font-medium text-[var(--color-muted)]">{profile.role}</p>
                 <p className="mt-3 text-sm leading-relaxed text-[var(--color-muted)]">
                   Looking for a software developer to build an MVP, backend API, payment integration, or AI
-                  assistant? Share your scope—I reply within 24 hours with next steps.
+                  assistant? Share your scope. I reply within 24 hours with next steps.
                 </p>
               </div>
             </div>

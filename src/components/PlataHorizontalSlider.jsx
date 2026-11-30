@@ -180,7 +180,7 @@ export default function PlataHorizontalSlider() {
               </h2>
 
               <p className="mt-5 text-[15px] leading-relaxed text-[var(--color-muted)]">
-                For everything we architect, we consider real-world impact — on smallholder farmers,
+                For everything we architect, we consider real-world impact on smallholder farmers,
                 Kenyan SMEs, and collaborative engineering teams.
               </p>
 

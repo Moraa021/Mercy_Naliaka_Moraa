@@ -12,10 +12,10 @@ export default function FAQ() {
       <div className="grid gap-10 lg:grid-cols-[0.9fr_1.3fr] lg:gap-16 items-start">
         <div className="lg:sticky lg:top-24">
           <SectionHeading
-            kicker="Common questions"
+            kicker="Before we start"
             title="Questions &"
             accent="clear answers"
-            desc="Everything you need to know about timelines, pricing, code ownership, and working together—explained without tech jargon."
+            desc="Everything you need to know about timelines, pricing, code ownership, and working together, explained without tech jargon."
             className="mb-6"
           />
 

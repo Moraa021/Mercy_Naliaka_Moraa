@@ -188,7 +188,7 @@ export default function Hero() {
             <div className="overflow-hidden rounded-3xl border border-[var(--color-line)] bg-[var(--color-panel)] shadow-[0_20px_50px_-25px_rgba(20,20,19,0.18)]">
               <img
                 src="/assets/hero-cover.jpg"
-                alt={`${profile.name} — ${profile.role}`}
+                alt={`${profile.name}, ${profile.role}`}
                 loading="eager"
                 fetchPriority="high"
                 decoding="async"

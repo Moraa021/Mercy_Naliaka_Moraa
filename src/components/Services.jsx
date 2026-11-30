@@ -18,11 +18,15 @@ function dispatchProjectIntent(subject) {
 export default function Services() {
   return (
     <Section id="services" className="bg-[var(--color-paper)] border-b border-[var(--color-line)]">
+      <p className="mb-5 max-w-2xl rounded-2xl border border-[var(--color-line)] bg-[var(--color-panel)] px-4 py-3 text-xs sm:text-sm text-[var(--color-muted)]">
+        Hiring for a business or organization rather than an engineering team? Here is how I turn business workflows into reliable software.
+      </p>
+
       <SectionHeading
-        kicker="How I can help you"
+        kicker="Client services"
         title="What I can build"
         accent="for your business"
-        desc="Whether you are launching a new app, accepting M-Pesa and card payments automatically, or building a smart assistant trained on your own guides—I handle the build from start to launch in plain language."
+        desc="Whether you are launching a new app, accepting M-Pesa (Daraja & Paystack) and card payments automatically, or building a smart assistant trained on your own guides, I handle the build from start to launch in plain language."
       />
 
       {/* 4 Client-Focused Service Cards */}

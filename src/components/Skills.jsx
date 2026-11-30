@@ -32,7 +32,7 @@ export default function Skills() {
   return (
     <Section id="skills" className="bg-[var(--color-panel)] border-y border-[var(--color-line)]">
       <SectionHeading
-        kicker="Core competencies & stack"
+        kicker="Technical toolkit"
         title="Backend & Systems"
         accent="competencies"
         desc="Systems programming in Go, concurrent pipelines, scalable Python microservices, relational persistence, and domain-grounded GraphRAG AI."

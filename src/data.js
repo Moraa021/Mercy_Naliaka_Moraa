@@ -7,7 +7,7 @@ export const profile = {
   locationNote: "Open to worldwide remote work & contract builds",
   email: "mercymoraa012@gmail.com",
   phone: "+254 757 450 853",
-  bio: "I am a Software Developer who takes products from architecture to live deployment—building Go and Python APIs, automated M-Pesa & Paystack payment workflows, cross-platform apps, and zero-hallucination GraphRAG AI systems. Whether you need an MVP shipped fast or a resilient backend scaled cleanly, I deliver software you can trust in production.",
+  bio: "I am a Software Developer who takes products from architecture to live deployment, building Go and Python APIs, automated M-Pesa (Daraja & Paystack) payment workflows, cross-platform apps, and zero-hallucination GraphRAG AI systems. Whether you need an MVP shipped fast or a resilient backend scaled cleanly, I deliver software you can trust in production.",
   socials: {
     linkedin: "https://www.linkedin.com/in/mercy-moraa-00a780363/",
     github: "https://github.com/Moraa021",
@@ -46,9 +46,9 @@ export const services = [
   {
     icon: "creditCard",
     title: "M-Pesa, Card Payments & Automation",
-    outcome: "Accept M-Pesa and card payments automatically without spending hours matching receipts in spreadsheets.",
+    outcome: "Accept M-Pesa (Daraja & Paystack) and card checkout automatically without spending hours matching receipts in spreadsheets.",
     deliverables: [
-      "Instant M-Pesa & card checkout that updates your records automatically",
+      "Direct Safaricom Daraja STK Push and Paystack card/mobile-money checkout that updates your records automatically",
       "Built-in checks to prevent duplicate charges or missing transactions",
       "One-click monthly sales, inventory, and profit reports",
     ],
@@ -85,7 +85,7 @@ export const faqs = [
   },
   {
     q: "How much does a project cost and how does pricing work?",
-    a: "Pricing depends on what you need—whether it is a focused M-Pesa payment integration, a custom AI assistant, or a full web or mobile app. After a free 20-minute discovery call, I send a clear milestone quote within 24–48 hours with no surprise fees.",
+    a: "Pricing depends on scope and is structured around fixed-price milestones for new MVPs, websites, and payment integrations, or monthly retainers and scoped sprints for ongoing system upgrades and support. After a free 20-minute discovery call, I send a clear milestone quote within 24 to 48 hours with no surprise fees.",
   },
   {
     q: "How long does it take to build and launch?",
@@ -97,7 +97,7 @@ export const faqs = [
   },
   {
     q: "Can you work with clients outside Kenya or join an existing team?",
-    a: "Yes. I am based in Kisumu, Kenya and work remotely with founders, organizations, and engineering teams worldwide—for one-off builds, ongoing retainers, or full-time software developer roles.",
+    a: "Yes. I am based in Kisumu, Kenya and work remotely with founders, organizations, and engineering teams worldwide, for one-off builds, ongoing retainers, or full-time software developer roles.",
   },
   {
     q: "What happens after launch if I need changes or support?",
@@ -114,7 +114,7 @@ export const deliverySteps = [
   {
     step: "02",
     title: "Weekly Working Builds",
-    text: "You get live staging previews, clean GitHub commits, and regular demos—no disappearing for weeks before launch.",
+    text: "You get live staging previews, clean GitHub commits, and regular demos, with no disappearing for weeks before launch.",
   },
   {
     step: "03",
@@ -343,7 +343,7 @@ export const moments = [
     date: "August 2026",
     location: "Nairobi, Kenya",
     text: "Selected as a National Finalist at the Kenya AI Challenge finals in Nairobi. Presented our AI-powered farmer intelligence system alongside leading AI innovators and engineers from across Kenya.",
-    story: "Competed at the prestigious Kenya AI Challenge Nairobi Finals, pitching DigiCow AI—an intelligent decision support system designed specifically for smallholder dairy farmers and youth extension agents. Out of hundreds of nationwide applicants, our team was selected to demonstrate how combining high-performance backend pipelines with domain-grounded AI can directly transform Kenya's agricultural economy.",
+    story: "Competed at the prestigious Kenya AI Challenge Nairobi Finals, pitching DigiCow AI, an intelligent decision support system designed specifically for smallholder dairy farmers and youth extension agents. Out of hundreds of nationwide applicants, our team was selected to demonstrate how combining high-performance backend pipelines with domain-grounded AI can directly transform Kenya's agricultural economy.",
     roleAndImpact: "Lead backend engineer and knowledge graph architect. Integrated Neo4j with GraphRAG pipelines to completely eliminate generative hallucinations, grounding all livestock disease and agronomy advisories in certified KALRO and ILRI peer-reviewed manuals.",
     achievements: [
       "Selected as National Finalist at the Nairobi Finals amongst top Kenyan innovators",
@@ -457,7 +457,7 @@ export const moments = [
     date: "September 2026",
     location: "Kisumu, Kenya",
     text: "Sharing perspectives on bridging artificial intelligence with core software engineering principles, concurrency, and domain-grounded solutions.",
-    story: "Participated in an in-depth fireside conversation on the evolution of software engineering in the era of artificial intelligence. Discussed how fundamental engineering principles—like type safety, concurrency primitives, and deterministic databases—are more crucial than ever when deploying non-deterministic LLMs.",
+    story: "Participated in an in-depth fireside conversation on the evolution of software engineering in the era of artificial intelligence. Discussed how fundamental engineering principles, like type safety, concurrency primitives, and deterministic databases, are more crucial than ever when deploying non-deterministic LLMs.",
     roleAndImpact: "Advocated for GraphRAG architectures and strict API contracts to ground AI in verifiable reality rather than relying on ungrounded generative predictions.",
     achievements: [
       "Shared technical insights on systems thinking and AI grounding",

@@ -23,7 +23,7 @@ export default function Hobbies() {
   return (
     <Section id="hobbies">
       <div className="flex flex-wrap items-center justify-between gap-4 mb-4">
-        <SectionHeading kicker="Life outside code" title="Outside" accent="the codebase" className="!mb-0" />
+        <SectionHeading kicker="Personal rhythm" title="Outside" accent="the codebase" className="!mb-0" />
 
         {/* Scroll Chevrons */}
         <div className="flex items-center gap-2">

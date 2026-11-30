@@ -52,7 +52,7 @@ export default function Moments() {
   return (
     <Section id="moments" className="bg-[var(--color-panel)] border-b border-[var(--color-line)]">
       <SectionHeading
-        kicker="Milestones & stage talks"
+        kicker="Highlights & recognition"
         title="Milestones &"
         accent="Stage Pitches"
         desc="National finals in Nairobi, hackathon podiums, stage demonstrations, and high-intensity systems engineering sprints."

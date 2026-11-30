@@ -10,9 +10,9 @@ export function SectionHeading({ kicker, title, accent, desc, className = "" }) 
   return (
     <div className={`mb-12 max-w-2xl ${className}`}>
       {kicker && (
-        <div className="mb-3.5 inline-flex items-center rounded-full border border-[var(--color-line)] bg-[var(--color-panel)] px-3.5 py-1 font-sans text-xs font-semibold uppercase tracking-wider text-[var(--color-muted)] shadow-2xs">
-          <span>{kicker}</span>
-        </div>
+        <p className="mb-3.5 inline-flex items-center rounded-full border border-[var(--color-line)] bg-[var(--color-panel)] px-3.5 py-1 font-sans text-xs font-semibold uppercase tracking-wider text-[var(--color-muted)] shadow-2xs">
+          {kicker}
+        </p>
       )}
       <h2 className="font-display text-3xl sm:text-4xl lg:text-[44px] font-bold tracking-tight leading-tight text-[var(--color-ink)]">
         {title} {accent && <span className="font-semibold text-stone-600">{accent}</span>}

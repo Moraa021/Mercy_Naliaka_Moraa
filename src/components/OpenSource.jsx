@@ -19,7 +19,7 @@ export default function OpenSource() {
   return (
     <Section id="opensource" className="bg-[var(--color-panel)] border-b border-[var(--color-line)]">
       <SectionHeading
-        kicker="Open source contributions"
+        kicker="Community & public code"
         title="Open Source"
         accent="contributions"
         desc="Verifiable public projects and upstream pull requests: an Apache-2.0 maternal care companion powered by Flutter and Neo4j, a merged PR on public-apis, and a Bitcoin Lightning payment gateway."
