@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mercy-moraa.onrender.com/sitemap.xml

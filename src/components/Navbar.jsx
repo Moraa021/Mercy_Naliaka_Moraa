@@ -1,16 +1,18 @@
 import { useEffect, useState } from "react";
-import { Menu, X, Download, Coffee } from "lucide-react";
+import { Menu, X, Download, Coffee, Briefcase } from "lucide-react";
 import { motion } from "motion/react";
 import { profile } from "../data";
 
 const LINKS = [
+  { href: "#services", id: "services", label: "Services" },
+  { href: "#works", id: "works", label: "Works" },
   { href: "#skills", id: "skills", label: "Stack" },
   { href: "#leadership", id: "leadership", label: "Leadership" },
-  { href: "#works", id: "works", label: "Works" },
   { href: "#journey", id: "journey", label: "Journey" },
   { href: "#opensource", id: "opensource", label: "Open Source" },
   { href: "#writing", id: "writing", label: "Writing" },
   { href: "#moments", id: "moments", label: "Milestones" },
+  { href: "#faq", id: "faq", label: "FAQ" },
   { href: "#contact", id: "contact", label: "Contact" },
 ];
 
@@ -85,7 +87,7 @@ export default function Navbar() {
               {profile.shortName || profile.name}
             </span>
             <span className="hidden sm:inline-block font-sans text-[11px] font-medium text-[var(--color-muted)]">
-              Software & Backend Dev
+              Software Developer
             </span>
           </div>
         </motion.a>
@@ -149,12 +151,16 @@ export default function Navbar() {
           </motion.a>
           <motion.a
             href="#contact"
-            onClick={() => setActiveSection("contact")}
+            onClick={() => {
+              setActiveSection("contact");
+              window.dispatchEvent(new CustomEvent("portfolio:hire-intent"));
+            }}
             whileHover={{ scale: 1.04 }}
             whileTap={{ scale: 0.96 }}
-            className="rounded-full bg-[var(--color-ink)] px-4 py-1.5 text-xs font-medium text-[var(--color-paper)] shadow-sm"
+            className="flex items-center gap-1.5 rounded-full bg-[var(--color-ink)] px-4 py-1.5 text-xs font-medium text-[var(--color-paper)] shadow-sm"
           >
-            Let&apos;s talk
+            <Briefcase size={13} strokeWidth={2} />
+            <span>Hire me</span>
           </motion.a>
         </div>
 
@@ -223,10 +229,12 @@ export default function Navbar() {
               onClick={() => {
                 setActiveSection("contact");
                 setOpen(false);
+                window.dispatchEvent(new CustomEvent("portfolio:hire-intent"));
               }}
-              className="rounded-full bg-[var(--color-ink)] px-4 py-2.5 text-center text-sm font-medium text-[var(--color-paper)] shadow-xs"
+              className="flex items-center justify-center gap-1.5 rounded-full bg-[var(--color-ink)] px-4 py-2.5 text-center text-sm font-medium text-[var(--color-paper)] shadow-xs"
             >
-              Let&apos;s talk
+              <Briefcase size={14} strokeWidth={2} />
+              <span>Hire me</span>
             </a>
           </div>
         </div>

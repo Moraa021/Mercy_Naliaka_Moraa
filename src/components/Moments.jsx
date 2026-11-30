@@ -87,6 +87,8 @@ export default function Moments() {
                     <img
                       src={reel.poster}
                       alt={reel.title || "Stage presentation reel"}
+                      loading="lazy"
+                      decoding="async"
                       className="h-full w-full object-cover opacity-85 transition-transform duration-700 group-hover:scale-105"
                     />
                     <span className="absolute inset-0 flex flex-col items-center justify-center gap-3 bg-[var(--color-ink)]/40 backdrop-blur-[2px]">

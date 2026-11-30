@@ -1,13 +1,13 @@
 export const profile = {
   name: "Mercy Naliaka Moraa",
   shortName: "Mercy Moraa",
-  role: "Software Engineer & Backend Developer",
-  tagline: "Building scalable backend architectures, concurrent Go systems & domain-grounded AI",
+  role: "Software Developer & Backend Engineer",
+  tagline: "I build fast, reliable backends, payment integrations & domain-grounded AI systems",
   location: "Kisumu, Kenya",
-  locationNote: "Open to worldwide remote work & relocation",
+  locationNote: "Open to worldwide remote work & contract builds",
   email: "mercymoraa012@gmail.com",
   phone: "+254 757 450 853",
-  bio: "I am a Software Engineer and Backend Developer specializing in Go concurrency, Python microservices (FastAPI/Flask), PostgreSQL, and domain-grounded GraphRAG systems. From architecting zero-hallucination knowledge graph pipelines at DigiCow AI (National Finalist, Kenya AI Challenge) to building automated financial reconciliation with Paystack and M-Pesa webhooks at LedgerMate, I build robust, memory-safe, production-grade backends that solve real problems.",
+  bio: "I am a Software Developer who takes products from architecture to live deployment—building Go and Python APIs, automated M-Pesa & Paystack payment workflows, cross-platform apps, and zero-hallucination GraphRAG AI systems. Whether you need an MVP shipped fast or a resilient backend scaled cleanly, I deliver software you can trust in production.",
   socials: {
     linkedin: "https://www.linkedin.com/in/mercy-moraa-00a780363/",
     github: "https://github.com/Moraa021",
@@ -16,18 +16,111 @@ export const profile = {
     email: "mailto:mercymoraa012@gmail.com",
   },
   resume: "/assets/Mercy_Naliaka_Moraa_Resume.pdf",
+  portrait: "/assets/professional-portrait.jpg",
   awards: [
     "National Finalist, Kenya AI Challenge (Nairobi Finals)",
     "Medalist, KijaniSpace Climate-Smart Agritech Hackathon",
-    "Creator of Nemo, an Earth observation agritech platform",
+    "Creator of Niamama & Nemo Open-Source Systems",
   ],
 };
 
 export const metrics = [
-  { num: "2+", label: "Deployed systems in production" },
-  { num: "38+", label: "Public repositories and modules" },
+  { num: "5+", label: "Shipped production & open-source systems" },
+  { num: "100+", label: "Peer code audits & QA reviews" },
   { num: "Finalist", label: "Kenya AI Challenge, Nairobi" },
-  { num: "14+", label: "REST APIs and automated webhooks" },
+  { num: "14+", label: "REST APIs & payment webhooks" },
+];
+
+export const services = [
+  {
+    icon: "smartphone",
+    title: "Websites, Web Apps & Mobile Apps",
+    outcome: "Turn your idea into a fast, easy-to-use website or mobile app that works smoothly even on slow or spotty internet.",
+    deliverables: [
+      "Clean, mobile-friendly design built around your customers",
+      "Works reliably across phones, tablets, and desktop browsers",
+      "Multi-language support (such as English & Swahili) and private user accounts",
+    ],
+    idealFor: "Founders, NGOs & growing businesses",
+  },
+  {
+    icon: "creditCard",
+    title: "M-Pesa, Card Payments & Automation",
+    outcome: "Accept M-Pesa and card payments automatically without spending hours matching receipts in spreadsheets.",
+    deliverables: [
+      "Instant M-Pesa & card checkout that updates your records automatically",
+      "Built-in checks to prevent duplicate charges or missing transactions",
+      "One-click monthly sales, inventory, and profit reports",
+    ],
+    idealFor: "Shops, service businesses & online platforms",
+  },
+  {
+    icon: "sparkles",
+    title: "Custom AI Assistants on Your Data",
+    outcome: "Give your staff or customers instant, reliable answers pulled strictly from your own manuals and records.",
+    deliverables: [
+      "Chat or SMS assistant trained on your guides, policies, or product catalog",
+      "Clear answers in plain English or Swahili with verified sources",
+      "Strict safeguards so it never invents pricing, medical, or policy advice",
+    ],
+    idealFor: "Agribusiness, clinics, schools & support teams",
+  },
+  {
+    icon: "server",
+    title: "System Upgrades, Fixes & Integrations",
+    outcome: "Connect the tools you already use, speed up sluggish software, and fix recurring bugs before they cost you customers.",
+    deliverables: [
+      "Connect your website, mobile app, spreadsheets, and SMS alerts",
+      "Fix reliability issues, strengthen security, and speed up slow screens",
+      "Thorough testing and clear handover so your team stays in control",
+    ],
+    idealFor: "Teams with existing software that needs care",
+  },
+];
+
+export const faqs = [
+  {
+    q: "Do I need to understand technical terms to work with you?",
+    a: "Not at all. You only need to share what problem you want solved and who will use the product. I translate your goals into a clear plan, explain trade-offs in plain language, and show you working progress every week.",
+  },
+  {
+    q: "How much does a project cost and how does pricing work?",
+    a: "Pricing depends on what you need—whether it is a focused M-Pesa payment integration, a custom AI assistant, or a full web or mobile app. After a free 20-minute discovery call, I send a clear milestone quote within 24–48 hours with no surprise fees.",
+  },
+  {
+    q: "How long does it take to build and launch?",
+    a: "Smaller automations, fixes, or business sites typically take 1–2 weeks. Full custom web apps, mobile apps, or AI platforms usually take 3–6 weeks, with live weekly demos so you can test features as they are built.",
+  },
+  {
+    q: "Will I own my code, website, and data when the project is done?",
+    a: "Yes, 100%. Once completed, you receive full ownership of the source code, accounts, database, and documentation. You are never locked into using me to keep your product running.",
+  },
+  {
+    q: "Can you work with clients outside Kenya or join an existing team?",
+    a: "Yes. I am based in Kisumu, Kenya and work remotely with founders, organizations, and engineering teams worldwide—for one-off builds, ongoing retainers, or full-time software developer roles.",
+  },
+  {
+    q: "What happens after launch if I need changes or support?",
+    a: "Every build includes a post-launch handover window for bug fixes and team training, plus optional monthly support if you want new features added as your business grows.",
+  },
+];
+
+export const deliverySteps = [
+  {
+    step: "01",
+    title: "Discovery & Clear Scope",
+    text: "Share your goal via the form or WhatsApp. Within 24 hours we align on deliverables, timeline, and a transparent milestone plan.",
+  },
+  {
+    step: "02",
+    title: "Weekly Working Builds",
+    text: "You get live staging previews, clean GitHub commits, and regular demos—no disappearing for weeks before launch.",
+  },
+  {
+    step: "03",
+    title: "Tested Launch & Handover",
+    text: "Launched live with thorough testing, plain-language guides, and full ownership of your code and accounts.",
+  },
 ];
 
 export const pillars = [
@@ -114,6 +207,7 @@ export const projects = [
     tags: ["Kenya AI Challenge National Finalist", "GraphRAG and LLM grounding", "Bilingual system"],
     title: "DigiCow AI, Farmer Intelligence System",
     subtitle: "AI-powered decision support for youth extension agents",
+    outcome: "Replaced guesswork with verified, bilingual (English & Swahili) veterinary advisories grounded in KALRO & ILRI manuals.",
     description:
       "Smallholder farmers in Kenya need fast, accurate agritech advice without the risk of AI hallucinations. DigiCow AI bridges domain agricultural knowledge with retrieval-grounded AI to deliver verified field recommendations.",
     bullets: [
@@ -135,6 +229,7 @@ export const projects = [
     tags: ["FinTech SaaS", "Automated reconciliation", "Paystack and M-Pesa"],
     title: "LedgerMate, Financial Management Platform",
     subtitle: "Bookkeeping and automated M-Pesa reconciliation for Kenyan businesses",
+    outcome: "Automated M-Pesa/Paystack transaction reconciliation, inventory costing, and instant P&L reporting for SMEs.",
     description:
       "Informal traders and SMEs in Kenya lose hours manually reconciling mobile-money payments with sales records. LedgerMate automates transaction capture, inventory costing, and financial reporting in one lightweight tool.",
     bullets: [
@@ -155,6 +250,7 @@ export const projects = [
     tags: ["Systems programming", "Zone01 systems suite"],
     title: "Go Concurrency and Algorithmic Engines",
     subtitle: "High-throughput utilities and custom memory structures",
+    outcome: "Delivered zero-dependency concurrent workers and thread-safe pipelines engineered for predictable latency.",
     description:
       "A collection of first-principles Go backend utilities and concurrent processing pipelines, built during the Zone01 Kisumu apprenticeship without relying on external libraries.",
     bullets: [
@@ -175,6 +271,7 @@ export const projects = [
     tags: ["Copernicus Sentinel-2", "FastAPI Telemetry", "Climate Agritech"],
     title: "Nemo Copernicus Earth Observation",
     subtitle: "Soil moisture modeling and climate alerts from satellite telemetry",
+    outcome: "Turned Sentinel-2 satellite telemetry into actionable SMS drought & soil-moisture alerts without costly ground sensors.",
     description:
       "Ingested multi-spectral Sentinel-2 satellite data and vegetation indices to forecast soil moisture deficits, delivering SMS-based advisories for Western Kenya farming clusters.",
     bullets: [
@@ -196,6 +293,7 @@ export const projects = [
     tags: ["Carbon Sequestration", "Cryptographic Verification", "PostgreSQL"],
     title: "Biochar Carbon Verification Ledger",
     subtitle: "Immutable audit trails for smallholder carbon credit verification",
+    outcome: "Enabled rural cooperatives to cryptographically verify carbon removal batches for voluntary carbon markets.",
     description:
       "Built a cryptographic verification backend enabling agricultural processors and smallholder cooperatives in Western Kenya to verify durable biochar carbon sequestration milestones.",
     bullets: [
@@ -449,10 +547,27 @@ export const skills = [
 
 export const openSourceProjects = [
   {
+    id: "niamama",
+    name: "Moraa021 / niamama",
+    title: "Niamama: Postpartum & Infant Care Companion",
+    type: "Open-Source Maintainer",
+    icon: "heart",
+    description:
+      "Offline-first maternal and infant care mobile app built with Flutter and Neo4j Grounded Clinical Intelligence, featuring end-to-end English/Kiswahili localization, WHO immunization reminders, GPS SOS routing, and zero-enumeration multi-tenant privacy.",
+    repoUrl: "https://github.com/Moraa021/niamama",
+    language: "Dart / Flutter · Neo4j",
+    stars: 0,
+    forks: 0,
+    tags: ["Flutter", "Neo4j Graph", "Kiswahili l10n", "Apache-2.0"],
+    featured: true,
+    isPr: false,
+  },
+  {
     id: "public-apis",
     name: "public-apis / public-apis",
     title: "Public APIs: DefiLlama Index Integration",
     type: "Merged Upstream PR #7164",
+    icon: "pr",
     description:
       "Merged upstream PR #7164 into the web's largest collective index of free developer APIs (320,000+ GitHub stars), adding verified DefiLlama decentralized finance endpoints and documentation.",
     repoUrl: "https://github.com/public-apis/public-apis/pull/7164",
@@ -468,6 +583,7 @@ export const openSourceProjects = [
     name: "lightning-webstore",
     title: "Bitcoin Lightning Webstore",
     type: "Open-Source Implementation",
+    icon: "bitcoin",
     description:
       "Flask web application integrating native Bitcoin Lightning Network payments via LND REST API, automated invoice polling, and Polar local testnet auto-detection.",
     repoUrl: "https://github.com/Moraa021/lightning-webstore",

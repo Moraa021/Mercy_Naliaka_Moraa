@@ -1,4 +1,4 @@
-import { Coffee } from "lucide-react";
+import { Coffee, Briefcase } from "lucide-react";
 import { profile } from "../data";
 
 const LINKS = [
@@ -42,11 +42,20 @@ export default function Footer() {
           </nav>
 
           <a
+            href="#contact"
+            onClick={() => window.dispatchEvent(new CustomEvent("portfolio:hire-intent"))}
+            className="flex items-center gap-1.5 rounded-full bg-[var(--color-ink)] px-4 py-2 text-sm font-medium text-[var(--color-paper)] transition-all hover:opacity-90"
+          >
+            <Briefcase size={14} strokeWidth={2} />
+            <span>Hire me</span>
+          </a>
+
+          <a
             href="https://www.buymeacoffee.com/mercymoraa"
             target="_blank"
             rel="noreferrer"
             aria-label="Buy me a coffee"
-            className="flex items-center gap-1.5 rounded-full bg-[var(--color-ink)] px-4 py-2 text-sm font-medium text-[var(--color-paper)] transition-all hover:opacity-90"
+            className="flex items-center gap-1.5 rounded-full border border-[var(--color-line)] bg-[var(--color-paper)] px-4 py-2 text-sm font-medium text-[var(--color-ink)] transition-colors hover:border-[var(--color-ink)]"
           >
             <Coffee size={14} strokeWidth={2} />
             <span>Buy me a coffee</span>

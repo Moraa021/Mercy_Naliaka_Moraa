@@ -1,9 +1,19 @@
-import { Star, ExternalLink, GitPullRequest } from "lucide-react";
+import { Star, ExternalLink, GitPullRequest, HeartPulse } from "lucide-react";
 import { motion } from "motion/react";
 import { openSourceProjects, profile } from "../data";
 import { Section, SectionHeading } from "./Section";
 import { GithubIcon, BitcoinIcon } from "./BrandIcons";
 import { TiltCard } from "./TiltCard";
+
+function RepoIcon({ repo }) {
+  if (repo.icon === "heart") {
+    return <HeartPulse size={20} strokeWidth={2} />;
+  }
+  if (repo.icon === "pr" || repo.isPr || repo.repoUrl?.includes("pull")) {
+    return <GitPullRequest size={20} strokeWidth={2} />;
+  }
+  return <BitcoinIcon className="h-5 w-5 text-[var(--color-ink)]" />;
+}
 
 export default function OpenSource() {
   return (
@@ -12,14 +22,12 @@ export default function OpenSource() {
         kicker="Open source contributions"
         title="Open Source"
         accent="contributions"
-        desc="Verifiable public contributions: an upstream merged pull request on the web's largest developer API repository and an experimental Bitcoin Lightning payment gateway."
+        desc="Verifiable public projects and upstream pull requests: an Apache-2.0 maternal care companion powered by Flutter and Neo4j, a merged PR on public-apis, and a Bitcoin Lightning payment gateway."
       />
 
-      {/* 2-Card Layout for the two verified projects */}
-      <div className="grid grid-cols-1 md:grid-cols-2 gap-6 sm:gap-8">
+      {/* Responsive 3-Card Layout for verified open-source projects */}
+      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
         {openSourceProjects.map((repo) => {
-          const isPR = repo.isPr || repo.repoUrl?.includes("pull");
-
           return (
             <TiltCard key={repo.name} maxTilt={5} className="h-full">
               <a
@@ -32,11 +40,7 @@ export default function OpenSource() {
                   <div className="flex items-start justify-between gap-4">
                     <div className="flex items-center gap-3">
                       <span className="flex h-11 w-11 items-center justify-center rounded-2xl border border-[var(--color-line)] bg-[var(--color-panel)] text-[var(--color-ink)] shrink-0 shadow-2xs">
-                        {isPR ? (
-                          <GitPullRequest size={20} strokeWidth={2} />
-                        ) : (
-                          <BitcoinIcon className="h-5 w-5 text-[var(--color-ink)]" />
-                        )}
+                        <RepoIcon repo={repo} />
                       </span>
                       <div>
                         <div className="flex flex-wrap items-center gap-2">

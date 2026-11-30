@@ -1,0 +1,21 @@
+{
+  "name": "Mercy Naliaka Moraa — Software Engineer & Backend Developer",
+  "short_name": "Mercy Moraa",
+  "description": "Personal brand portfolio of Mercy Naliaka Moraa, Software Engineer & Backend Developer specializing in Go concurrency, Python (FastAPI), PostgreSQL, and GraphRAG AI.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f6f3ec",
+  "theme_color": "#141413",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    },
+    {
+      "src": "/assets/hero-cover.jpg",
+      "sizes": "1427x1422",
+      "type": "image/jpeg"
+    }
+  ]
+}

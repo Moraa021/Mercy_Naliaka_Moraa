@@ -1,6 +1,7 @@
 import Navbar from "./components/Navbar";
 import Hero from "./components/Hero";
 import Metrics from "./components/Metrics";
+import Services from "./components/Services";
 import Skills from "./components/Skills";
 import Leadership from "./components/Leadership";
 import Works from "./components/Works";
@@ -9,6 +10,7 @@ import OpenSource from "./components/OpenSource";
 import Writings from "./components/Writings";
 import Moments from "./components/Moments";
 import Hobbies from "./components/Hobbies";
+import FAQ from "./components/FAQ";
 import Contact from "./components/Contact";
 import Footer from "./components/Footer";
 
@@ -23,7 +25,10 @@ export default function App() {
         {/* 2. Key Proof Metrics */}
         <Metrics />
 
-        {/* 3. Core Tech Stack & Capabilities (Top Priority for Recruiters) */}
+        {/* 3. Client Services & Delivery Process */}
+        <Services />
+
+        {/* 4. Core Tech Stack & Capabilities */}
         <Skills />
 
         {/* 4. Stage Talks & Technical Leadership */}
@@ -44,10 +49,13 @@ export default function App() {
         {/* 8. Milestones, Hackathon Honors & Stage Pitch Reel */}
         <Moments />
 
-        {/* 9. Personal Balance & Hobbies */}
+        {/* 10. Personal Balance & Hobbies */}
         <Hobbies />
 
-        {/* 10. Direct Contact & Hire Inquiry */}
+        {/* 11. Frequently Asked Questions */}
+        <FAQ />
+
+        {/* 12. Direct Contact & Hire Inquiry */}
         <Contact />
       </main>
       <Footer />

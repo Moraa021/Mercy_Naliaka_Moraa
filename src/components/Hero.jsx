@@ -1,4 +1,4 @@
-import { Mail, ArrowRight, Download, Sparkles } from "lucide-react";
+import { Mail, ArrowRight, Download, Briefcase } from "lucide-react";
 import { motion } from "motion/react";
 import { profile } from "../data";
 import { GithubIcon, LinkedinIcon, XIcon } from "./BrandIcons";
@@ -35,9 +35,14 @@ export default function Hero() {
         <div>
           {/* Availability & Plata-Style Kinetic Rotating Badge */}
           <div className="mb-6 flex flex-wrap items-center gap-3">
-            <div className="inline-flex items-center rounded-full border border-[var(--color-line)] bg-[var(--color-panel)] px-3.5 py-1.5 font-sans text-xs font-semibold uppercase tracking-wider text-[var(--color-muted)] shadow-2xs">
-              <span>Available for Hire & Remote</span>
-            </div>
+            <a
+              href="#contact"
+              onClick={() => window.dispatchEvent(new CustomEvent("portfolio:hire-intent"))}
+              className="inline-flex items-center gap-2 rounded-full border border-[var(--color-line)] bg-[var(--color-panel)] px-3.5 py-1.5 font-sans text-xs font-semibold uppercase tracking-wider text-[var(--color-muted)] shadow-2xs transition-colors hover:border-[var(--color-ink)] hover:text-[var(--color-ink)]"
+            >
+              <span className="h-2 w-2 rounded-full bg-emerald-500 animate-pulse" aria-hidden />
+              <span>Available for Hire &amp; Remote</span>
+            </a>
 
             <RotatingKineticBadge
               prefix="BACKEND STACK"
@@ -53,11 +58,11 @@ export default function Hero() {
           </div>
 
           {/* Plata-Style Kinetic Main Headline */}
-          <h1 className="font-display text-[11vw] font-bold leading-[0.98] tracking-[-0.03em] sm:text-6xl md:text-7xl lg:text-[76px] text-[var(--color-ink)]">
-            <KineticTitle text="Software engineer &" as="span" />
+          <h1 className="font-display text-[10vw] font-bold leading-[0.98] tracking-[-0.03em] sm:text-6xl md:text-7xl lg:text-[72px] text-[var(--color-ink)]">
+            <KineticTitle text="Software developer" as="span" />
             <br />
             <span className="font-bold text-[var(--color-ink)]">
-              <KineticTitle text="backend developer." as="span" delay={0.2} />
+              <KineticTitle text="building scalable systems." as="span" delay={0.2} />
             </span>
           </h1>
 
@@ -87,14 +92,27 @@ export default function Hero() {
           {/* Plata-Style Spring Action CTAs */}
           <div className="mt-8 flex flex-wrap items-center gap-3">
             <motion.a
-              href="#works"
+              href="#contact"
+              onClick={() => window.dispatchEvent(new CustomEvent("portfolio:hire-intent"))}
               whileHover={{ scale: 1.03 }}
               whileTap={{ scale: 0.97 }}
               transition={{ type: "spring", stiffness: 400, damping: 25 }}
               className="group flex items-center gap-2 rounded-full bg-[var(--color-ink)] px-6 py-3.5 text-sm font-medium text-[var(--color-paper)] shadow-sm"
             >
-              <span>Explore featured systems</span>
+              <Briefcase size={15} strokeWidth={2} />
+              <span>Hire me</span>
               <ArrowRight size={16} className="transition-transform group-hover:translate-x-1" />
+            </motion.a>
+
+            <motion.a
+              href="#works"
+              whileHover={{ scale: 1.03 }}
+              whileTap={{ scale: 0.97 }}
+              transition={{ type: "spring", stiffness: 400, damping: 25 }}
+              className="group flex items-center gap-2 rounded-full border border-[var(--color-line)] bg-[var(--color-panel)] px-5 py-3.5 text-sm font-medium text-[var(--color-ink)] transition-colors hover:border-[var(--color-ink)] shadow-2xs"
+            >
+              <span>Explore featured systems</span>
+              <ArrowRight size={15} className="transition-transform group-hover:translate-x-1" />
             </motion.a>
 
             {profile.resume && (
@@ -106,24 +124,18 @@ export default function Hero() {
                 whileHover={{ scale: 1.03 }}
                 whileTap={{ scale: 0.97 }}
                 transition={{ type: "spring", stiffness: 400, damping: 25 }}
-                className="flex items-center gap-2 rounded-full border border-[var(--color-line)] bg-[var(--color-panel)] px-5 py-3.5 text-sm font-medium text-[var(--color-ink)] transition-colors hover:border-[var(--color-ink)] shadow-2xs"
+                className="flex items-center gap-2 rounded-full border border-[var(--color-line)] px-5 py-3.5 text-sm font-medium text-[var(--color-ink)] transition-colors hover:border-[var(--color-ink)]"
               >
                 <Download size={15} strokeWidth={2} />
                 <span>Resume (PDF)</span>
               </motion.a>
             )}
-
-            <motion.a
-              href="#contact"
-              whileHover={{ scale: 1.03 }}
-              whileTap={{ scale: 0.97 }}
-              transition={{ type: "spring", stiffness: 400, damping: 25 }}
-              className="flex items-center gap-2 rounded-full border border-[var(--color-line)] px-5 py-3.5 text-sm font-medium transition-colors hover:border-[var(--color-ink)]"
-            >
-              <Sparkles size={14} className="text-amber-600" />
-              <span>Get in touch</span>
-            </motion.a>
           </div>
+
+          {/* Client Trust & Response Strip */}
+          <p className="mt-4 font-sans text-xs font-medium text-[var(--color-muted)]">
+            24h response time &middot; Weekly working demos &middot; Full source-code ownership
+          </p>
 
           {/* Social Icons Bar */}
           <div className="mt-9 flex items-center gap-4 text-[var(--color-ink)]/70">
@@ -176,7 +188,10 @@ export default function Hero() {
             <div className="overflow-hidden rounded-3xl border border-[var(--color-line)] bg-[var(--color-panel)] shadow-[0_20px_50px_-25px_rgba(20,20,19,0.18)]">
               <img
                 src="/assets/hero-cover.jpg"
-                alt={profile.name}
+                alt={`${profile.name} — ${profile.role}`}
+                loading="eager"
+                fetchPriority="high"
+                decoding="async"
                 className="aspect-[4/5] w-full object-cover object-top transition-transform duration-700 hover:scale-105"
               />
             </div>

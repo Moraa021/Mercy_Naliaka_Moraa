@@ -187,6 +187,14 @@ export default function Works() {
                         {p.description}
                       </p>
 
+                      {p.outcome && (
+                        <div className="mt-2.5 rounded-xl border border-[var(--color-line)]/80 bg-[var(--color-paper)] px-3 py-2">
+                          <p className="text-[11px] sm:text-xs leading-snug text-[var(--color-ink)]">
+                            <span className="font-semibold">Outcome:</span> {p.outcome}
+                          </p>
+                        </div>
+                      )}
+
                       {/* Compact Bullets */}
                       {p.bullets && p.bullets.length > 0 && (
                         <div className="mt-3 space-y-1.5 border-t border-[var(--color-line)]/50 pt-2.5">
@@ -256,6 +264,26 @@ export default function Works() {
             ))}
           </AnimatePresence>
         </div>
+      </div>
+
+      <div className="mt-8 flex flex-col items-start justify-between gap-4 rounded-2xl border border-[var(--color-line)] bg-[var(--color-panel)] px-6 py-4 sm:flex-row sm:items-center">
+        <p className="text-xs sm:text-sm text-[var(--color-muted)]">
+          Need a similar backend, payment automation, or AI system built for your organization?
+        </p>
+        <a
+          href="#contact"
+          onClick={() =>
+            window.dispatchEvent(
+              new CustomEvent("portfolio:hire-intent", {
+                detail: { subject: "Project Inquiry: Custom Software Build" },
+              })
+            )
+          }
+          className="inline-flex shrink-0 items-center gap-1.5 rounded-full bg-[var(--color-ink)] px-4 py-2 text-xs font-medium text-[var(--color-paper)] shadow-xs transition-opacity hover:opacity-90"
+        >
+          <span>Hire me for a build</span>
+          <ExternalLink size={12} />
+        </a>
       </div>
     </Section>
   );
